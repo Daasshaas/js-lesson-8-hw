@@ -4,32 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <script src="src/app.js" type="module" defer></script>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container" id="bookmarkApp">
-  <h1>Закладки</h1>
-  <input type="text" id="bookmarkInput" placeholder="URL">
-  <button id="addBookmarkBtn">Додати</button>
-  <ul id="bookmarkList"></ul>
-</div>
+     <div class="container" id="bookmarkApp">
+    <h1>Закладки</h1>
+    <input type="text" id="bookmarkInput" placeholder="URL">
+    <button id="addBookmarkBtn">Додати</button>
+    <ul id="bookmarkList"></ul>
+  </div>
 
-<div class="container" id="formApp">
-<h1>Форма</h1>
-<input type="text" id="username" placeholder="Логін">
-<input type="password" id="password" placeholder="Пароль">
-<div style="text-align:center;">
-<button id="saveBtn">Зберегти</button>
-</div>
-</div>
+  <div class="container" id="formApp">
+    <h1>Форма</h1>
+    <input type="text" id="username" placeholder="Логін">
+    <input type="password" id="password" placeholder="Пароль">
+    <button id="saveBtn">Зберегти</button>
+  </div>
 
-  <div class="container">
+  <div class="container" id="productsApp">
     <h1>Каталог продуктів</h1>
-    <input type="text" id="searchInput" placeholder="Пошук продуктів..." />
+    <input type="text" id="searchInput" placeholder="Пошук продуктів...">
     <div id="productsContainer"></div>
   </div>
-  <script src="https://cdn.jsdelivr.net/npm/handlebars@latest/dist/handlebars.min.js"></script>
 
+  <script src="https://cdn.jsdelivr.net/npm/handlebars@latest/dist/handlebars.min.js"></script>
+<script src="src/app.js" type="module" defer></script>
 </body>
 </html>
